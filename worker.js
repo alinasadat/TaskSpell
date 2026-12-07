@@ -2,7 +2,7 @@
 // Deploy steps are in README.md. Set the key with:  npx wrangler secret put ANTHROPIC_API_KEY
 
 // Only your site may call this proxy. Replace with your GitHub Pages address.
-const ALLOWED_ORIGINS = ["https://YOUR-USERNAME.github.io", "http://localhost:8000"];
+const ALLOWED_ORIGINS = ["https://alinasadat.github.io", "http://localhost:8000"];
 const MODEL = "claude-haiku-5-5";
 const MAX_TOKENS = 600;
 
