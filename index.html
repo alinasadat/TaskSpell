@@ -157,7 +157,7 @@ const LEVELS=['1 star: a few big steps','2 stars: a handful of steps','3 stars: 
 let tasks=[], spice=2, saveTimer=null, undo=null, busy=new Set(), sheetId=null, editing=null;
 
 /* ---- AI config: set proxyUrl to your Cloudflare Worker URL to skip API keys (see README) ---- */
-const CONFIG={proxyUrl:'',model:'claude-haiku-5-5'};
+const CONFIG={proxyUrl:'https://taskspell-proxy.alinasadat-taskhci.workers.dev',model:'claude-haiku-5-5'};
 function getKey(){try{return localStorage.getItem('ts-key')||''}catch(e){return ''}}
 function setKey(k){try{k?localStorage.setItem('ts-key',k):localStorage.removeItem('ts-key')}catch(e){}}
 const aiReady=()=>!!(CONFIG.proxyUrl||getKey());
